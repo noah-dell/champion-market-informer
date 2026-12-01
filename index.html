@@ -201,7 +201,7 @@
       <!-- Left: Price Table -->
       <div>
         <div class="heading" style="font-size:14px;font-weight:700;margin-bottom:4px;">Current Price Indicators</div>
-        <div style="font-size:11px;color:var(--text-light);margin-bottom:16px;">Sources: BLS PPI, FRED, SMU, Nucor CSP, Nucor-Yamato &amp; Gerdau/Steel Dynamics published price lists (Aug 3 lists + $50/st Oct 1 hike), AISI &middot; Data as of December 1, 2026</div>
+        <div style="font-size:11px;color:var(--text-light);margin-bottom:16px;">Sources: BLS PPI, FRED, SMU, Nucor CSP, Nucor-Yamato &amp; Gerdau/Steel Dynamics published price lists (Aug 3 lists + $50/st Oct 1 hike), AISI &middot; YoY vs. late Nov 2025 (plate: SMU $1,015; beams: $72.00/cwt list) &middot; Data as of December 1, 2026</div>
         <table class="price-table">
           <thead><tr><th>Material</th><th>Index / Price</th><th style="text-align:right;">YoY Change</th></tr></thead>
           <tbody id="steel-price-table"></tbody>
@@ -456,8 +456,8 @@ const deckProxy=[
 // ── Steel Price Table (no copper) ──
 const steelPrices=[
   {material:"Hot-Rolled Coil (HRC)",price:"$1,345/ton (Nucor CSP, wk of Nov 30)",yoy:"~+57% YoY",dir:"up"},
-  {material:"Plate",price:"$1,550/ton (SMU avg, Nov 10)",yoy:"+$155 since late Aug",dir:"up"},
-  {material:"Beams (Common WF)",price:"~$1,750/ton (~$87.50/cwt list, after $50/st Oct 1 hike)",yoy:"+$50/st since Sep",dir:"up"},
+  {material:"Plate",price:"$1,550/ton (SMU avg, Nov 10)",yoy:"~+53% YoY",dir:"up"},
+  {material:"Beams (Common WF)",price:"~$1,750/ton ($87.50/cwt Nucor-Yamato list)",yoy:"+21.5% YoY",dir:"up"},
   {material:"Rebar",price:"$1,084/ton (late Aug; unconfirmed)",yoy:"~+25% YoY",dir:"up"},
   {material:"Steel Bar Joists (PPI Index)",price:"112.9 (Oct '26)",yoy:"+34.1% YoY",dir:"up"},
   {material:"Composite Floor Deck (20 ga)",price:"$3.85–5.40/SF",yoy:"+8–13% YoY",dir:"up"},
